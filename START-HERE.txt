@@ -1,0 +1,50 @@
+MOHAMMED YOUSIF | GITHUB PAGES PORTFOLIO
+=======================================
+
+1. Unzip the downloaded ZIP. Open index.html locally to preview the site.
+2. Open https://github.com/myousif2/myousif2.github.io
+3. On the Code tab choose Add file > Upload files.
+4. Drag the CONTENTS of the unzipped folder (not the outer folder) into GitHub.
+   Keep the images directory intact; you should see index.html at repository root.
+   Commit changes to main.
+5. Open the repository Settings > Pages. Choose Deploy from a branch,
+   select main and / (root), then Save. If already enabled, leave it as is.
+6. Visit https://myousif2.github.io after deployment completes.
+
+UPDATING WITHOUT WRITING CODE
+----------------------------
+To swap a project image, export your real CAD render or photo as a PNG.
+Name it exactly like the corresponding placeholder and upload it to the images
+directory in GitHub (choose to replace the existing file and commit).
+  hero.png               featured engineering image on the home page
+  gps-tracker-mount.png  GPS tracker project
+  rdv.png                rotor decelerator project
+  perseus.png            future team project
+  cubesat.png            future independent project
+Images on project pages and the homepage automatically use these files.
+Recommended image dimensions: about 1400 x 900 pixels.
+
+To update text, open the relevant HTML file on GitHub and click the pencil
+(Edit this file). Find the existing written text and replace only the words
+between the tags, leaving the surrounding HTML alone. Commit changes.
+index.html = home, introduction, project summaries, skills and contact
+gps-tracker-mount.html = GPS mount case study
+rdv.html = RDV case study
+perseus.html = future project page
+cubesat.html = planned independent project page
+resume.html = public-facing résumé overview
+style.css = design/layout (no need to change)
+
+Before sharing:
+- Replace placeholder imagery and captions with your own actual images.
+- Add verified analysis/test results, not assumptions presented as measurements.
+- Verify personal details, education, and project contributions.
+- Only publish club materials you have permission to share.
+- Add public email and LinkedIn links if desired. Contact currently uses GitHub.
+- The résumé page is printable and does not expose your phone/email. If you want
+  a downloadable résumé, upload a public-safe resume.pdf in the repository root
+  and follow the marked EDIT comment in resume.html.
+- Future project statuses are intentionally marked. Update them only as the work
+  progresses, or remove their cards before sharing with recruiters.
+
+No packages, frameworks, build process, or paid hosting are required.
