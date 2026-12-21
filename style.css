@@ -12,3 +12,13 @@
 .hero h1 .accent {
     display: none;
 }
+.project-link[href="rdv.html"] img {
+    object-fit: contain;
+    background: #f5f7f9;
+}
+
+.case-figure img[src*="rdv.png"] {
+    object-fit: contain;
+    aspect-ratio: auto;
+    max-height: 700px;
+}
